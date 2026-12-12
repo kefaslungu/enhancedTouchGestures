@@ -1,5 +1,5 @@
 # Enhanced Touch Gestures/installTasks.py
-# Copyright 2017-2026 Joseph Lee, released under GPL.
+# Copyright 2017-2027 Joseph Lee, released under GPL.
 
 # Provides needed routines during add-on installation and removal.
 # Mostly checks compatibility.
