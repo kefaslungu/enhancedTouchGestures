@@ -4,20 +4,21 @@
 # Implements needed improvements for various touchscreen gestures.
 
 import builtins
-import globalPluginHandler
 from functools import cached_property
-import touchHandler
+
+import addonHandler
+import config
+import globalPluginHandler
+import inputCore
 import keyboardHandler
 import scriptHandler
-import inputCore
-import ui
-from globalCommands import commands
-import config
 import tones
+import touchHandler
+import ui
 import wx
+from globalCommands import commands
 from logHandler import log
 from utils.displayString import DisplayStringStrEnum
-import addonHandler
 
 # Some add-on messages are exact copies of NVDA Core (call the built-in gettext function).
 # Pyright: ignore attribute access issue (builtins._ points to Gettext function in NVDA Core).
