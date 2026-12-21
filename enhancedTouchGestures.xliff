@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-<file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/da12445794d02267d83c199e1e77d84cbbaba680/readme.md">
+<file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/bc10f1ee83aa4d3550cc384f1e8e95ecc94513d5/readme.md">
 <skeleton>
 # $(ID:9e115a5a-6eea-43dd-9fb7-5e04b30c78a9)
 
@@ -8,7 +8,7 @@
 
 $(ID:e6504be6-5e4b-4295-a849-34ce5dc63141)
 
-$(ID:9511b6dc-4eeb-416b-8eb7-6848845548c1)
+$(ID:ecceedbd-c4f1-4ac8-952c-3f6b138aa1ef)
 
 ## $(ID:38dc1140-ff81-4e4f-bd97-31338ef6c68b)
 
@@ -62,12 +62,12 @@ $(ID:6120f0c8-a73f-47ca-a9b5-4cc54f47512f)
 <source>This add-on provides additional touchscreen gestures for NVDA, including focus reporting and synth settings ring gestures.</source>
 </segment>
 </unit>
-<unit id="9511b6dc-4eeb-416b-8eb7-6848845548c1">
+<unit id="ecceedbd-c4f1-4ac8-952c-3f6b138aa1ef">
 <notes>
 <note appliesTo="source">line: 8</note>
 </notes>
 <segment>
-<source>Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed.</source>
+<source>Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed. Installing and enabling additional touchscreen support add-ons alongside this add-on is not supported and can cause problems with NVDA's touch interaction features.</source>
 </segment>
 </unit>
 <unit id="38dc1140-ff81-4e4f-bd97-31338ef6c68b">
