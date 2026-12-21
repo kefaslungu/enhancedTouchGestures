@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 12:14+0000\n"
-"PO-Revision-Date: 2026-12-14 12:15\n"
+"POT-Creation-Date: 2026-12-21 03:49+0000\n"
+"PO-Revision-Date: 2026-12-21 03:51\n"
 "Last-Translator: \n"
 "Language-Team: Bulgarian\n"
 "Language: bg_BG\n"
@@ -35,7 +35,7 @@ msgid "You are using a portable copy of NVDA and the device supports touch inter
 msgstr "Използвате преносимо копие на NVDA и устройството поддържа сензорно взаимодействие. NVDA трябва да бъде инсталиран, за да използвате функциите на добавката."
 
 #. Translators: The name of a touch mode.
-#: addon\globalPlugins\enhancedTouchGestures.py:43
+#: addon\globalPlugins\enhancedTouchGestures.py:44
 msgid "synth settings mode"
 msgstr "режим за настройки на синтезатора"
 
@@ -43,17 +43,17 @@ msgstr "режим за настройки на синтезатора"
 #. Add-on summary/title, usually the user visible name of the add-on
 #. Translators: Summary/title for this add-on
 #. to be shown on installation and add-on information found in add-on store
-#: addon\globalPlugins\enhancedTouchGestures.py:55 buildVars.py:21
+#: addon\globalPlugins\enhancedTouchGestures.py:56 buildVars.py:21
 msgid "Enhanced Touch Gestures"
 msgstr "Подобрени сензорни жестове (Enhanced Touch Gestures)"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:154
+#: addon\globalPlugins\enhancedTouchGestures.py:155
 msgid "Emulates pressing tab on the system keyboard"
 msgstr "Емулира натискането на TAB от системната клавиатура"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:162
+#: addon\globalPlugins\enhancedTouchGestures.py:163
 msgid "Emulates pressing shift+tab on the system keyboard"
 msgstr "Емулира натискането на Shift+TAB от системната клавиатура"
 
@@ -67,5 +67,5 @@ msgstr "Тази добавка предоставя допълнителни ж
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
 msgid "* NVDA 2026.3.3 or later is required."
-msgstr ""
+msgstr "* Изисква се NVDA версия 2026.3.3 или по-нова."
 

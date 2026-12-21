@@ -4,7 +4,7 @@
 
 Ev pêvek ji bo NVDA-yê jestên ekrana desta yên zêdetir peyda dike, di nav de raporkirina fokusê û jestên zengilê yên mîhengên synthê.
 
-Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed.
+Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed. Installing and enabling additional touchscreen support add-ons alongside this add-on is not supported and can cause problems with NVDA's touch interaction features.
 
 ## Ferman
 

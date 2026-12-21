@@ -4,7 +4,7 @@
 
 Это дополнение предоставляет дополнительные жесты для сенсорного экрана NVDA, включая жесты для объявления фокуса и настроек кольца синтезатора.
 
-Примечание: для работы этого дополнения требуется компьютер с сенсорным экраном под управлением Windows 10 или 11 и установленной NVDA.
+Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed. Installing and enabling additional touchscreen support add-ons alongside this add-on is not supported and can cause problems with NVDA's touch interaction features.
 
 ## Команды
 
