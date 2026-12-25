@@ -15,9 +15,9 @@ import scriptHandler
 import tones
 import touchHandler
 import ui
+import winUser
 import wx
 from globalCommands import commands
-import winUser
 from logHandler import log
 from utils.displayString import DisplayStringStrEnum
 
