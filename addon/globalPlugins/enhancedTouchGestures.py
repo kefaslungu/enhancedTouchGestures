@@ -17,6 +17,7 @@ import touchHandler
 import ui
 import wx
 from globalCommands import commands
+import winUser
 from logHandler import log
 from utils.displayString import DisplayStringStrEnum
 
@@ -48,6 +49,17 @@ class TouchMode(DisplayStringStrEnum):
 # Disable the add-on completely if touch support is disabled (hardware or this is portable NVDA).
 def touchSupportRequired(cls):
 	return globalPluginHandler.GlobalPlugin if not touchHandler.touchSupported() else cls
+
+# For system shortcuts, keyboardInputGesture.fromName will fail on Non Latin layouts,
+# We'll just skip the character lookup and pass the virtual key code directly.
+def _sendWinShortcut(letter: str) -> None:
+	"""Send Windows+letter, whatever the active keyboard layout."""
+	keyboardHandler.KeyboardInputGesture(
+		[(winUser.VK_LWIN, False)],
+		ord(letter.upper()),
+		0,
+		False,
+	).send()
 
 
 @touchSupportRequired
@@ -199,3 +211,71 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	)
 	def script_prevSynthSetting(self, gesture: inputCore.InputGesture):
 		commands.script_previousSynthSetting(gesture)
+
+
+	# windows commands like start and the rest
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Opens the start menu"),
+		gesture="ts:2finger_bottom_tap",
+	)
+	def script_openStart(self, gesture: inputCore.InputGesture):
+		keyboardHandler.KeyboardInputGesture.fromName("windows").send()
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Opens taskview"),
+		gesture="ts:3finger_bottom_tap",
+	)
+	def script_openTaskView(self, gesture: inputCore.InputGesture):
+		keyboardHandler.KeyboardInputGesture.fromName("windows+tab").send()
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Go to previous virtual desktop"),
+		gesture="ts:3finger_bottom_flickleft",
+	)
+	def script_previousVirtualDesktop(self, gesture: inputCore.InputGesture):
+		keyboardHandler.KeyboardInputGesture.fromName("control+windows+leftArrow").send()
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("go to next virtual desktop"),
+		gesture="ts:3finger_bottom_flickright",
+	)
+	def script_nextVirtualDesktop(self, gesture: inputCore.InputGesture):
+		keyboardHandler.KeyboardInputGesture.fromName("control+windows+rightArrow").send()
+
+	# The following must use the helper _sendWinShortcut()
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Opens action center"),
+		gesture="ts:2finger_double_bottom_tap",
+	)
+	def script_quickSettings(self, gesture: inputCore.InputGesture):
+		_sendWinShortcut("a")
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Opens the notifications center"),
+		gesture="ts:3finger_double_bottom_tap",
+	)
+	def script_openNotificationsCenter(self, gesture: inputCore.InputGesture):
+		_sendWinShortcut("n")
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Shows the desktop"),
+		gesture="ts:2finger_triple_bottom_tap",
+	)
+	def script_showDesktop(self, gesture: inputCore.InputGesture):
+		_sendWinShortcut("d")
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Shows the notifications area"),
+		gesture="ts:3finger_triple_bottom_tap",
+	)
+	def script_showNotificationArea(self, gesture: inputCore.InputGesture):
+		_sendWinShortcut("b")
+
