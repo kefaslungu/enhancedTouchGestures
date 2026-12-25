@@ -229,6 +229,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		commands.script_decreaseLargeSynthSetting(gesture)
 
 	# windows commands like start and the rest
+	# Most of this gestures will work the same regardless of NVDA in use
+	# Only differences will be that this ones only work at the bottom, whereas that of windows works everywhere.
+	# Not all though, some gestures will not just be the same.
+	# See: https://support.microsoft.com/en-us/windows/hardware/input-devices/touch-gestures-for-windows
+
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
 		description=_("Opens the start menu"),
@@ -240,7 +245,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
 		description=_("Opens taskview"),
-		gesture="ts:3finger_bottom_tap",
+		gesture="ts:4finger_bottom_tap",
 	)
 	def script_openTaskView(self, gesture: inputCore.InputGesture):
 		keyboardHandler.KeyboardInputGesture.fromName("windows+tab").send()
@@ -248,7 +253,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
 		description=_("Go to previous virtual desktop"),
-		gesture="ts:3finger_bottom_flickleft",
+		gesture="ts:4finger_bottom_flickleft",
 	)
 	def script_previousVirtualDesktop(self, gesture: inputCore.InputGesture):
 		keyboardHandler.KeyboardInputGesture.fromName("control+windows+leftArrow").send()
@@ -256,7 +261,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
 		description=_("go to next virtual desktop"),
-		gesture="ts:3finger_bottom_flickright",
+		gesture="ts:4finger_bottom_flickright",
 	)
 	def script_nextVirtualDesktop(self, gesture: inputCore.InputGesture):
 		keyboardHandler.KeyboardInputGesture.fromName("control+windows+rightArrow").send()
@@ -281,7 +286,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
 		description=_("Shows the desktop"),
-		gesture="ts:2finger_triple_bottom_tap",
+		gesture="ts:2finger_bottom_flickdown",
 	)
 	def script_showDesktop(self, gesture: inputCore.InputGesture):
 		_sendWinShortcut("d")
