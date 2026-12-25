@@ -244,19 +244,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
-		description=_("Opens taskview"),
+		description=_("Opens Task View"),
 		gesture="ts:4finger_bottom_tap",
 	)
 	def script_openTaskView(self, gesture: inputCore.InputGesture):
 		keyboardHandler.KeyboardInputGesture.fromName("windows+tab").send()
-
-	@scriptHandler.script(
-		# Translators: input help message for Enhanced touch Gestures command.
-		description=_("Go to previous virtual desktop"),
-		gesture="ts:4finger_bottom_flickleft",
-	)
-	def script_previousVirtualDesktop(self, gesture: inputCore.InputGesture):
-		keyboardHandler.KeyboardInputGesture.fromName("control+windows+leftArrow").send()
 
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
@@ -265,6 +257,14 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	)
 	def script_nextVirtualDesktop(self, gesture: inputCore.InputGesture):
 		keyboardHandler.KeyboardInputGesture.fromName("control+windows+rightArrow").send()
+
+	@scriptHandler.script(
+		# Translators: input help message for Enhanced touch Gestures command.
+		description=_("Go to previous virtual desktop"),
+		gesture="ts:4finger_bottom_flickleft",
+	)
+	def script_previousVirtualDesktop(self, gesture: inputCore.InputGesture):
+		keyboardHandler.KeyboardInputGesture.fromName("control+windows+leftArrow").send()
 
 	# The following must use the helper _sendWinShortcut()
 	@scriptHandler.script(
