@@ -26,7 +26,9 @@ addon_info = AddonInfo(
 	addon_version="26.11",
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
-	addon_changelog=_("""* NVDA 2026.3.3 or later is required."""),
+	addon_changelog=_("""* NVDA 2026.3.3 or later is required.
+* Added a collection of edge gestures (performed on or close to the edge of the screen), including bottom edge gestures such as opening Start menu (two finger tap), switching virtual desktops (four finger flick left/right), and opening quick settings (two finger double tap).
+* Added three finger flick up and down gestures to synth settings mode to change the selected setting in larger increments."""),
 	# Author(s)
 	addon_author="Joseph Lee <joseph.lee22590@gmail.com>, Kefas Lungu <jameskefaslungu@gmail.com>",
 	# URL for the add-on documentation support

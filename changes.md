@@ -5,6 +5,8 @@ This page lists the complete changelog for Enhanced Touch Gestures add-on releas
 ## Version 27.01
 
 * NVDA 2026.3.3 or later is required.
+* Added a collection of edge gestures (performed on or close to the edge of the screen), including bottom edge gestures such as opening Start menu (two finger tap), switching virtual desktops (four finger flick left/right), and opening quick settings (two finger double tap).
+* Added three finger flick up and down gestures to synth settings mode to change the selected setting in larger increments.
 
 ## Version 26.11
 
