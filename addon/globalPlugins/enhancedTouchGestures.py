@@ -212,6 +212,21 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	def script_prevSynthSetting(self, gesture: inputCore.InputGesture):
 		commands.script_previousSynthSetting(gesture)
 
+	@scriptHandler.script(
+		description=commands.script_increaseLargeSynthSetting.__doc__,
+		gesture="ts(synthsettings):3finger_flickUp",
+		speakOnDemand=True,
+	)
+	def script_increaseLargeSynthSetting(self, gesture: inputCore.InputGesture):
+		commands.script_increaseLargeSynthSetting(gesture)
+
+	@scriptHandler.script(
+		description=commands.script_decreaseLargeSynthSetting.__doc__,
+		gesture="ts(synthsettings):3finger_flickDown",
+		speakOnDemand=True,
+	)
+	def script_decreaseLargeSynthSetting(self, gesture: inputCore.InputGesture):
+		commands.script_decreaseLargeSynthSetting(gesture)
 
 	# windows commands like start and the rest
 	@scriptHandler.script(
