@@ -31,7 +31,7 @@ NVDA can perform different commands when touch gestures are done on or close to 
 * 2 finger double tap from bottom edge: open quick settings (Windows+A).
 * 2 finger flick down near bottom edge: show desktop.
 * 3 finger double tap from bottom edge: open notification center (Windows+N).
-* 3 finger double tap from bottom edge: move to system tray (notification area).
+* 3 finger triple tap from bottom edge: move to system tray (notification area).
 * 4 finger tap from bottom edge: open Task View.
 * 4 finger flick right from bottom edge: switch to next virtual desktop.
 * 4 finger flick left from bottom edge: switch to previous virtual desktop.
