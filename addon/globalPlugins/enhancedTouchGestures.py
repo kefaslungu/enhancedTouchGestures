@@ -16,6 +16,7 @@ import tones
 import touchHandler
 import ui
 import winUser
+import winVersion
 import wx
 from globalCommands import commands
 from logHandler import log
@@ -277,11 +278,12 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
-		description=_("Opens the notifications center"),
+		description=_("Opens the notifications center (Windows 11)"),
 		gesture="ts:3finger_double_bottom_tap",
 	)
 	def script_openNotificationsCenter(self, gesture: inputCore.InputGesture):
-		_sendWinShortcut("n")
+		if winVersion.getWinVer() >= winVersion.WIN11:
+			_sendWinShortcut("n")
 
 	@scriptHandler.script(
 		# Translators: input help message for Enhanced touch Gestures command.
