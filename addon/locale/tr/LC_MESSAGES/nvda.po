@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-21 03:49+0000\n"
-"PO-Revision-Date: 2026-12-21 03:52\n"
+"POT-Creation-Date: 2026-12-28 04:33+0000\n"
+"PO-Revision-Date: 2026-12-28 04:35\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -35,7 +35,7 @@ msgid "You are using a portable copy of NVDA and the device supports touch inter
 msgstr "NVDA'nın taşınabilir bir kopyasını kullanıyorsunuz ve cihaz dokunmatik etkileşimi destekliyor. Eklenti özelliklerini kullanmak için NVDA'nın kurulu olması gerekir."
 
 #. Translators: The name of a touch mode.
-#: addon\globalPlugins\enhancedTouchGestures.py:44
+#: addon\globalPlugins\enhancedTouchGestures.py:46
 msgid "synth settings mode"
 msgstr "sentezleyici ayarları modu"
 
@@ -43,19 +43,59 @@ msgstr "sentezleyici ayarları modu"
 #. Add-on summary/title, usually the user visible name of the add-on
 #. Translators: Summary/title for this add-on
 #. to be shown on installation and add-on information found in add-on store
-#: addon\globalPlugins\enhancedTouchGestures.py:56 buildVars.py:21
+#: addon\globalPlugins\enhancedTouchGestures.py:69 buildVars.py:21
 msgid "Enhanced Touch Gestures"
 msgstr "Gelişmiş Dokunma Hareketleri"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:155
+#: addon\globalPlugins\enhancedTouchGestures.py:168
 msgid "Emulates pressing tab on the system keyboard"
 msgstr "Sistem klavyesinde Sekme tuşuna basmayı taklit eder"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:163
+#: addon\globalPlugins\enhancedTouchGestures.py:176
 msgid "Emulates pressing shift+tab on the system keyboard"
 msgstr "Sistem klavyesinde Shift+Sekme tuşlarına basmayı taklit eder"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:240
+msgid "Opens the start menu"
+msgstr "Başlat ​​menüsünü açar"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:248
+msgid "Opens Task View"
+msgstr "Görev Görünümünü açar"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:256
+msgid "go to next virtual desktop"
+msgstr "sonraki sanal masaüstüne git"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:264
+msgid "Go to previous virtual desktop"
+msgstr "Önceki sanal masaüstüne git"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:273
+msgid "Opens action center"
+msgstr "Eylem merkezini açar"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:281
+msgid "Opens the notifications center (Windows 11)"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:290
+msgid "Shows the desktop"
+msgstr "Masaüstünü gösterir"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:298
+msgid "Shows the notifications area"
+msgstr "Bildirim alanını gösterir"
 
 #. Add-on description
 #. Translators: Long description to be shown for this add-on on add-on information from add-on store
@@ -66,6 +106,10 @@ msgstr "Bu eklenti, NVDA için odak durum bildirimi ve ses sentezleyici ayar hal
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* NVDA 2026.3.3 or later is required."
-msgstr "NVDA 2026.3.3 veya daha yeni bir sürüm gerekli."
+msgid "* NVDA 2026.3.3 or later is required.\n"
+"* Added a collection of edge gestures (performed on or close to the edge of the screen), including bottom edge gestures such as opening Start menu (two finger tap), switching virtual desktops (four finger flick left/right), and opening quick settings (two finger double tap).\n"
+"* Added three finger flick up and down gestures to synth settings mode to change the selected setting in larger increments."
+msgstr "* NVDA 2026.3.3 veya daha yeni bir sürüm gerekli.\n"
+"* Ekranın kenarında veya kenarına yakın yerlerde gerçekleştirilen bir dizi kenar hareketi eklendi; bunlar arasında Başlat menüsünü açma (iki parmakla dokunma), sanal masaüstleri arasında geçiş yapma (dört parmakla sola/sağa kaydırma) ve hızlı ayarları açma (iki parmakla çift dokunma) gibi alt kenar hareketleri de yer alıyor.\n"
+"* Seçili ayarı daha büyük adımlarla değiştirmek için sentezleyici ayarları kipine üç parmakla yukarı ve aşağı kaydırma hareketleri eklendi."
 

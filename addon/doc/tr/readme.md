@@ -4,7 +4,7 @@
 
 Bu eklenti, NVDA için odağı bildirme ve sentez ayarları halka hareketleri de dahil olmak üzere ek dokunmatik ekran hareketleri sağlar.
 
-Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA installed. Installing and enabling additional touchscreen support add-ons alongside this add-on is not supported and can cause problems with NVDA's touch interaction features.
+Not: Bu eklenti, NVDA yüklü bir Windows 10 veya 11 dokunmatik ekranlı bilgisayar gerektirir. Bu eklentiyle birlikte ek dokunmatik ekran desteği eklentilerinin yüklenmesi ve etkinleştirilmesi desteklenmemektedir ve NVDA'nın dokunmatik etkileşim özelliklerinde sorunlara neden olabilir.
 
 ## Komutlar
 
@@ -23,9 +23,22 @@ Note: this add-on requires a Windows 10 or 11 touchscreen computer with NVDA ins
 * Dört parmakla yukarı kaydırma: geçerli pencerenin başlığını bildirir.
 * Dört parmakla aşağı kaydırma: durum çubuğu metnini bildirir.
 
+### Kenar hareketleri
+
+NVDA, dokunmatik hareketler ekranın kenarlarında veya kenarlarına yakın yerlerde yapıldığında farklı komutlar gerçekleştirebilir. Bunun için NVDA'nın dokunmatik etkileşim ayarlarından "Kenar hareketlerini etkinleştir" seçeneğinin etkinleştirilmesi gerekir. Kenar hareketleri etkinleştirildiğinde:
+
+* Alt kenardan iki parmakla dokunma: Başlat menüsünü açar.
+* Alt kenardan iki parmakla çift dokunma: Hızlı ayarları açar (Windows+A).
+* Alt kenara yakın bir yerde iki parmakla aşağı doğru kaydır: masaüstünü gösterir.
+* 3 finger double tap from bottom edge: open notification center (Windows+N, Windows 11).
+* 3 finger triple tap from bottom edge: move to system tray (notification area).
+* Alt kenardan 4 parmakla dokunma: Görev Görünümünü açar.
+* Alt kenardan sağa doğru 4 parmakla kaydırma hareketi: bir sonraki sanal masaüstüne geçiş yapar.
+* Alt kenardan sola doğru 4 parmak hareketi: önceki sanal masaüstüne geçiş yapar.
+
 ## Sentezleyici ayarları dokunmatik modu
 
-Ses seçme ve ses seviyesini değiştirme gibi sentezleyici ayarlarını hızlı bir şekilde değiştirmek için bu modu kullanabilirsiniz. Bu modda, sentez ayarları arasında geçiş yapmak için iki parmakla sola veya sağa kaydırma hareketini kullanın ve değerleri değiştirmek için iki parmakla yukarı ve aşağı kaydırma hareketini kullanın. Bu hareketler, klavyedeki synth ayarları zil komutlarının hareketlerini yansıtır.
+Bu kipi, ses seçimi ve ses seviyesi ayarı gibi sentezleyici ayarlarını hızlıca değiştirmek için kullanabilirsiniz. Bu kipte, sentezleyici ayarları arasında geçiş yapmak için iki parmağınızla sola veya sağa kaydırın, değerleri değiştirmek için iki parmağınızla yukarı ve aşağı kaydırın ve ayarları daha büyük artışlarla değiştirmek için üç parmağınızla yukarı ve aşağı kaydırın. Bu hareketler, klavyedeki sentezleyici ayarları halka komutlarını yansıtır.
 
 Her eklenti sürümü arasında yapılan değişikliklerin bir listesi için [eklenti sürümleri için değişiklik günlükleri][1] belgesine bakın.
 
