@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-28 04:33+0000\n"
-"PO-Revision-Date: 2026-12-28 04:35\n"
+"PO-Revision-Date: 2026-12-28 10:46\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -85,7 +85,7 @@ msgstr "Eylem merkezini açar"
 #. Translators: input help message for Enhanced touch Gestures command.
 #: addon\globalPlugins\enhancedTouchGestures.py:281
 msgid "Opens the notifications center (Windows 11)"
-msgstr ""
+msgstr "Bildirim merkezini açar (Windows 11)"
 
 #. Translators: input help message for Enhanced touch Gestures command.
 #: addon\globalPlugins\enhancedTouchGestures.py:290

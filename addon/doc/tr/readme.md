@@ -30,8 +30,8 @@ NVDA, dokunmatik hareketler ekranın kenarlarında veya kenarlarına yakın yerl
 * Alt kenardan iki parmakla dokunma: Başlat menüsünü açar.
 * Alt kenardan iki parmakla çift dokunma: Hızlı ayarları açar (Windows+A).
 * Alt kenara yakın bir yerde iki parmakla aşağı doğru kaydır: masaüstünü gösterir.
-* 3 finger double tap from bottom edge: open notification center (Windows+N, Windows 11).
-* 3 finger triple tap from bottom edge: move to system tray (notification area).
+* Alt kenardan üç parmakla çift dokunma: Bildirim merkezini açar (Windows+N, Windows 11).
+* Alt kenardan üç parmakla üç kez dokunma: Sistem tepsisine (bildirim alanına) gider.
 * Alt kenardan 4 parmakla dokunma: Görev Görünümünü açar.
 * Alt kenardan sağa doğru 4 parmakla kaydırma hareketi: bir sonraki sanal masaüstüne geçiş yapar.
 * Alt kenardan sola doğru 4 parmak hareketi: önceki sanal masaüstüne geçiş yapar.
