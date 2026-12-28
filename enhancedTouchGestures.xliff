@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-<file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/3f0dfbbe5e85abeb42ca511b2977df5f7e9fd6e0/readme.md">
+<file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/34f11464b2f6f8728cbd76ea91bc3d3d140345c2/readme.md">
 <skeleton>
 # $(ID:9e115a5a-6eea-43dd-9fb7-5e04b30c78a9)
 
@@ -34,8 +34,8 @@ $(ID:a1fcb6d1-367e-4091-b66a-0c6ea9cb7a06)
 * $(ID:5adfeae9-a744-4bad-86c8-c07b00fd131a)
 * $(ID:0a4d06fd-0d76-44a7-81b3-4db9f373b884)
 * $(ID:dbbaa9a0-daad-4988-bb86-18e2a41c3526)
-* $(ID:4a3d7e6e-92db-4547-b23d-7ea0c7b18116)
-* $(ID:ab7817cb-0906-4409-a546-aa6744cf88d1)
+* $(ID:2d151284-610f-4ff9-816f-83ad5f4a1941)
+* $(ID:64650c3f-c7d9-4470-b579-7483d5437de3)
 * $(ID:59662107-2e12-4f0b-a933-6c6f8acc45be)
 * $(ID:74fdc369-1bd9-4b7f-9ff7-36f765f36739)
 * $(ID:1568ceb7-ce01-4db8-bb11-27cc13131b5d)
@@ -253,22 +253,22 @@ $(ID:6120f0c8-a73f-47ca-a9b5-4cc54f47512f)
 <source>2 finger flick down near bottom edge: show desktop.</source>
 </segment>
 </unit>
-<unit id="4a3d7e6e-92db-4547-b23d-7ea0c7b18116">
+<unit id="2d151284-610f-4ff9-816f-83ad5f4a1941">
 <notes>
 <note appliesTo="source">line: 34</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
-<source>3 finger double tap from bottom edge: open notification center (Windows+N).</source>
+<source>3 finger double tap from bottom edge: open notification center (Windows+N, Windows 11).</source>
 </segment>
 </unit>
-<unit id="ab7817cb-0906-4409-a546-aa6744cf88d1">
+<unit id="64650c3f-c7d9-4470-b579-7483d5437de3">
 <notes>
 <note appliesTo="source">line: 35</note>
 <note appliesTo="source">prefix: * </note>
 </notes>
 <segment>
-<source>3 finger double tap from bottom edge: move to system tray (notification area).</source>
+<source>3 finger triple tap from bottom edge: move to system tray (notification area).</source>
 </segment>
 </unit>
 <unit id="59662107-2e12-4f0b-a933-6c6f8acc45be">
